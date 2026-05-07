@@ -1,2 +1,5 @@
-# leadforge
-LeadForge - AI Sales Agent Builder for lead generation, qualification, and automated outreach
+# LeadForge
+
+AI Sales Agent Builder
+
+Build powerful sales agents with natural language.
